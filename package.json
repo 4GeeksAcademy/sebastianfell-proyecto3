@@ -1,0 +1,14 @@
+{
+  "name": "healthcore",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  },
+  "scripts": {
+    "start": "npx tsx src/index.ts"
+  }
+}
